@@ -68,13 +68,15 @@
 
 ## ⬇️ Как скачать
 
+**Последний релиз:** откройте [Releases](https://github.com/ShelyGanz/kinopub-tvos/releases/latest), скачайте **Source code (zip)** и распакуйте архив.
+
 Через git:
 
 ```bash
 git clone https://github.com/ShelyGanz/kinopub-tvos.git
 ```
 
-Или без git: на странице репозитория нажмите **Code → Download ZIP** и распакуйте архив.
+Или текущую версию из ветки `main`: на странице репозитория нажмите **Code → Download ZIP**.
 
 ## 🚀 Как установить
 
