@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="tvOS 18+" src="https://img.shields.io/badge/tvOS-18%2B-black?logo=apple">
   <img alt="Swift 5" src="https://img.shields.io/badge/Swift-5-orange?logo=swift">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-blue">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
