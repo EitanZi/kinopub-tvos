@@ -2,7 +2,7 @@ import Foundation
 
 // MARK: - Items
 
-/// Терпимое к формату число: kino.pub иногда присылает `quality` как
+/// Терпимое к формату число: kino.watch иногда присылает `quality` как
 /// Int, String, а в отдельных выдачах — как Bool. Раньше один такой
 /// элемент ронял декодирование всего списка (и главная оставалась пустой).
 struct FlexibleInt: Codable, Hashable {
@@ -283,7 +283,7 @@ struct ItemsPage {
 
 // MARK: - History
 
-/// Запись истории просмотров Kinopab. `media` — конкретная серия/файл,
+/// Запись истории просмотров kino.watch. `media` — конкретная серия/файл,
 /// на котором остановился пользователь, с её длительностью для прогресса.
 struct HistoryEntry: Codable, Identifiable {
     let time: Int?

@@ -2,7 +2,7 @@ import Foundation
 
 /// Централизованная конфигурация приложения.
 ///
-/// Базовый адрес API по умолчанию — официальный `https://api.kinopub.com`.
+/// Базовый адрес API по умолчанию — `https://api.kinopub.com` (API сервиса kino.watch).
 /// Его можно переопределить в разделе «Профиль» (ключ UserDefaults `kinopub.apiBase`)
 /// или переменной окружения `KINOPUB_API_BASE` при запуске из Xcode.
 enum AppConfig {

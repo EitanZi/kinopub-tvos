@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Вход через device-flow kino.pub: код на экране + QR-код страницы входа.
+/// Вход через device-flow kino.watch: код на экране + QR-код страницы входа.
 struct LoginView: View {
     @EnvironmentObject private var auth: AuthService
 
@@ -26,7 +26,7 @@ struct LoginView: View {
                             .font(.system(size: 76, weight: .bold))
                     }
 
-                    Text("Войдите в аккаунт kino.pub")
+                    Text("Войдите в аккаунт kino.watch")
                         .font(.title2.weight(.semibold))
 
                     VStack(alignment: .leading, spacing: 18) {
@@ -89,7 +89,7 @@ struct LoginView: View {
     }
 
     private var displayURL: String {
-        guard let url = device?.verificationURL else { return "kino.pub/device" }
+        guard let url = device?.verificationURL else { return "kino.watch/device" }
         let host = url.host ?? ""
         return host + url.path
     }

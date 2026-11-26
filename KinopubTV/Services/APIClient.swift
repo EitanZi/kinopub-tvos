@@ -30,7 +30,7 @@ final class APIClient: ObservableObject {
         }
     }
 
-    /// Страница списка с учётом пагинации kino.pub (страницы с 1).
+    /// Страница списка с учётом пагинации kino.watch (страницы с 1).
     func page(_ path: String, params: [String: String] = [:], page: Int) async throws -> ItemsPage {
         var params = params
         params["page"] = "\(page)"

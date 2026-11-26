@@ -12,7 +12,7 @@ extension Notification.Name {
 
 /// Полноэкранный нативный плеер tvOS (AVPlayerViewController): транспортная
 /// панель, дорожки/субтитры, инфо-панель и жесты пульта Siri Remote — из коробки.
-/// Прогресс отправляется на kino.pub, в конце серии предлагается следующая.
+/// Прогресс отправляется на kino.watch, в конце серии предлагается следующая.
 @MainActor
 final class PlayerCoordinator: NSObject, ObservableObject {
     /// Идёт подготовка к воспроизведению (догрузка карточки, поиск ссылки).

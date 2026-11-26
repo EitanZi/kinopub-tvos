@@ -66,7 +66,7 @@ struct ProfileView: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("Kinopub для Apple TV \(Self.version)")
                             .font(.caption.weight(.semibold))
-                        Text("Неофициальный клиент kino.pub. Не связан с администрацией сервиса.")
+                        Text("Неофициальный клиент kino.watch. Не связан с администрацией сервиса.")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                         Text("Разработчик: github.com/ShelyGanz")
